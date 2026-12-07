@@ -1,0 +1,8 @@
+# Build context for mayhem/Dockerfile: the FULL repo including .git (the grader uses the
+# history), minus local build outputs.
+mayhem/build/
+bazel-*
+*.o
+*.a
+.DS_Store
+*.swp
