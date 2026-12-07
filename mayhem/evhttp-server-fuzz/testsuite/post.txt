@@ -1,0 +1,6 @@
+POST /v1/models/m:predict HTTP/1.1
+Host: localhost
+Content-Type: application/json
+Content-Length: 27
+
+{"instances": [[1.0, 2.0]]}
